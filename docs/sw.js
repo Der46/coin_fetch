@@ -1,4 +1,4 @@
-const CACHE_NAME = "coinmaster-rewards-20261213233452";
+const CACHE_NAME = "coinmaster-rewards-20261214101004";
 
 const APP_SHELL = [
   "./",
@@ -7,7 +7,12 @@ const APP_SHELL = [
   "./icons/icon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/apple-touch-icon.png"
+  "./icons/apple-touch-icon.png",
+  "./mark.webp",
+  "./team-cm.webp",
+  "./team-sof.webp",
+  "./team-gangster.webp",
+  "./team-cmb.webp"
 ];
 
 self.addEventListener("install", event => {

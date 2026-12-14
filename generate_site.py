@@ -78,7 +78,7 @@ I18N = {
         "languageLabel": "語言",
         "siteTitle": "Coin Master 每日獎勵連結",
         "lastUpdated": "最後更新",
-        "baseTimeNotice": "由大佬群CSL製作",
+        "baseTimeNotice": "由大佬群製作",
         "unitSpin": "能量",
         "unitCoin": "金幣",
         "summaryPrefix": "目前共收錄",
@@ -100,12 +100,13 @@ I18N = {
         "iosHintTitle": "iPhone / iPad 安裝提示",
         "iosHintText": "請點選 Safari 分享按鈕，然後選擇「加入主畫面」。",
         "footerText": "本頁僅整理公開獎勵連結，實際領取狀態以遊戲內顯示為準。",
+        "tapTeam": "點選隊伍查看",
     },
     "en": {
         "languageLabel": "Language",
         "siteTitle": "Coin Master Daily Reward Links",
         "lastUpdated": "Last updated",
-        "baseTimeNotice": "Made by 大佬群CSL",
+        "baseTimeNotice": "Made by 大佬群",
         "unitSpin": "Spins",
         "unitCoin": "Coins",
         "summaryPrefix": "Currently collected",
@@ -127,12 +128,13 @@ I18N = {
         "iosHintTitle": "iPhone / iPad install tip",
         "iosHintText": "Tap the Safari Share button, then choose “Add to Home Screen”.",
         "footerText": "This page only organizes public reward links. Actual claim status depends on the game.",
+        "tapTeam": "Tap a team to view it",
     },
     "vi": {
         "languageLabel": "Ngôn ngữ",
         "siteTitle": "Liên kết phần thưởng Coin Master hằng ngày",
         "lastUpdated": "Cập nhật lần cuối",
-        "baseTimeNotice": "Thực hiện bởi 大佬群CSL",
+        "baseTimeNotice": "Thực hiện bởi 大佬群",
         "unitSpin": "Lượt quay",
         "unitCoin": "Xu",
         "summaryPrefix": "Hiện có",
@@ -154,12 +156,13 @@ I18N = {
         "iosHintTitle": "Gợi ý cài đặt trên iPhone / iPad",
         "iosHintText": "Nhấn nút Chia sẻ trong Safari, rồi chọn “Thêm vào Màn hình chính”.",
         "footerText": "Trang này chỉ tổng hợp liên kết quà công khai. Trạng thái nhận thực tế phụ thuộc vào trò chơi.",
+        "tapTeam": "Chạm vào một đội để xem",
     },
     "ja": {
         "languageLabel": "言語",
         "siteTitle": "Coin Master デイリー報酬リンク",
         "lastUpdated": "最終更新",
-        "baseTimeNotice": "大佬群CSL 制作",
+        "baseTimeNotice": "大佬群 制作",
         "unitSpin": "スピン",
         "unitCoin": "コイン",
         "summaryPrefix": "現在",
@@ -181,12 +184,13 @@ I18N = {
         "iosHintTitle": "iPhone / iPad インストール方法",
         "iosHintText": "Safari の共有ボタンを押して、「ホーム画面に追加」を選択してください。",
         "footerText": "このページは公開報酬リンクを整理したものです。実際の受取状況はゲーム内表示に従ってください。",
+        "tapTeam": "チームをタップして表示",
     },
     "ko": {
         "languageLabel": "언어",
         "siteTitle": "Coin Master 일일 보상 링크",
         "lastUpdated": "마지막 업데이트",
-        "baseTimeNotice": "大佬群CSL 제작",
+        "baseTimeNotice": "大佬群 제작",
         "unitSpin": "스핀",
         "unitCoin": "코인",
         "summaryPrefix": "현재",
@@ -208,12 +212,13 @@ I18N = {
         "iosHintTitle": "iPhone / iPad 설치 안내",
         "iosHintText": "Safari 공유 버튼을 누른 뒤 “홈 화면에 추가”를 선택하세요.",
         "footerText": "이 페이지는 공개 보상 링크를 정리한 것입니다. 실제 수령 상태는 게임 내 표시를 따릅니다.",
+        "tapTeam": "팀을 눌러 확인하세요",
     },
     "th": {
         "languageLabel": "ภาษา",
         "siteTitle": "ลิงก์รางวัลรายวัน Coin Master",
         "lastUpdated": "อัปเดตล่าสุด",
-        "baseTimeNotice": "จัดทำโดย 大佬群CSL",
+        "baseTimeNotice": "จัดทำโดย 大佬群",
         "unitSpin": "สปิน",
         "unitCoin": "เหรียญ",
         "summaryPrefix": "ขณะนี้มี",
@@ -235,12 +240,13 @@ I18N = {
         "iosHintTitle": "วิธีติดตั้งบน iPhone / iPad",
         "iosHintText": "แตะปุ่มแชร์ใน Safari แล้วเลือก “เพิ่มไปยังหน้าจอโฮม”",
         "footerText": "หน้านี้รวบรวมเฉพาะลิงก์รางวัลสาธารณะ สถานะการรับจริงขึ้นอยู่กับในเกม",
+        "tapTeam": "แตะที่ทีมเพื่อดู",
     },
     "id": {
         "languageLabel": "Bahasa",
         "siteTitle": "Tautan Hadiah Harian Coin Master",
         "lastUpdated": "Terakhir diperbarui",
-        "baseTimeNotice": "Dibuat oleh 大佬群CSL",
+        "baseTimeNotice": "Dibuat oleh 大佬群",
         "unitSpin": "Spin",
         "unitCoin": "Koin",
         "summaryPrefix": "Saat ini ada",
@@ -262,12 +268,13 @@ I18N = {
         "iosHintTitle": "Tips instal iPhone / iPad",
         "iosHintText": "Ketuk tombol Bagikan di Safari, lalu pilih “Tambahkan ke Layar Utama”.",
         "footerText": "Halaman ini hanya mengatur tautan hadiah publik. Status klaim sebenarnya bergantung pada game.",
+        "tapTeam": "Ketuk tim untuk melihat",
     },
     "es": {
         "languageLabel": "Idioma",
         "siteTitle": "Enlaces diarios de recompensas de Coin Master",
         "lastUpdated": "Última actualización",
-        "baseTimeNotice": "Hecho por 大佬群CSL",
+        "baseTimeNotice": "Hecho por 大佬群",
         "unitSpin": "Tiradas",
         "unitCoin": "Monedas",
         "summaryPrefix": "Hay",
@@ -289,12 +296,13 @@ I18N = {
         "iosHintTitle": "Consejo de instalación en iPhone / iPad",
         "iosHintText": "Toca el botón Compartir en Safari y elige “Añadir a pantalla de inicio”.",
         "footerText": "Esta página solo organiza enlaces públicos de recompensa. El estado real depende del juego.",
+        "tapTeam": "Toca un equipo para verlo",
     },
     "pt": {
         "languageLabel": "Idioma",
         "siteTitle": "Links diários de recompensas Coin Master",
         "lastUpdated": "Última atualização",
-        "baseTimeNotice": "Feito por 大佬群CSL",
+        "baseTimeNotice": "Feito por 大佬群",
         "unitSpin": "Giros",
         "unitCoin": "Moedas",
         "summaryPrefix": "Há",
@@ -316,6 +324,7 @@ I18N = {
         "iosHintTitle": "Dica de instalação no iPhone / iPad",
         "iosHintText": "Toque no botão Compartilhar no Safari e escolha “Adicionar à Tela de Início”.",
         "footerText": "Esta página apenas organiza links públicos de recompensa. O status real depende do jogo.",
+        "tapTeam": "Toque num time para ver",
     },
 }
 
@@ -678,9 +687,20 @@ PAGE_TEMPLATE = r"""<!doctype html>
       line-height: 1.3;
       letter-spacing: 0.02em;
       text-shadow: 0 1px 0 rgb(0 0 0 / 0.5);
-      /* 讓「大佬群CSL」這類中日韓名稱不會在字中間被拆開 */
+      /* 讓「大佬群」這類中日韓名稱不會在字中間被拆開 */
       word-break: keep-all;
       text-wrap: balance;
+      font-family: inherit;
+      cursor: pointer;
+      transition: filter 150ms ease-out, translate 150ms ease-out;
+    }
+
+    .site-header .credit-badge:hover {
+      filter: brightness(1.15);
+    }
+
+    .site-header .credit-badge:active {
+      translate: 0 1px;
     }
 
     .credit-badge svg {
@@ -1172,6 +1192,209 @@ PAGE_TEMPLATE = r"""<!doctype html>
       }
     }
 
+    /* ---------- Splash（開場動畫） ---------- */
+
+    .splash {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483647;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at 50% 45%, #1a5c3c, #04150e 70%);
+      cursor: pointer;
+      animation: splashOut 0.4s ease-in 1s forwards;
+    }
+
+    .splash img {
+      display: block;
+      width: min(78vw, 62vh, 460px);
+      height: auto;
+      animation: splashIn 0.45s ease-out both;
+    }
+
+    @keyframes splashIn {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+    }
+
+    @keyframes splashOut {
+      to {
+        opacity: 0;
+        visibility: hidden;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .splash,
+      .splash img {
+        animation-duration: 0.01s;
+      }
+    }
+
+    /* ---------- Logo dialog（大佬群） ---------- */
+
+    #logoDialog {
+      width: min(520px, calc(100vw - 12px));
+      max-width: calc(100vw - 12px);
+      max-height: calc(100vh - 12px);
+      max-height: calc(100dvh - 12px);
+      padding: 0;
+      overflow: hidden;
+    }
+
+    #logoDialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-dialog-head {
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 6px 6px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-dialog-head h2 {
+      margin: 0;
+      font-size: 1.0625rem;
+      line-height: 1.3;
+    }
+
+    .logo-dialog-head form {
+      margin: 0;
+    }
+
+    .logo-close {
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      padding: 0;
+      border: none;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 1.125rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .logo-close:hover {
+      background: var(--surface-muted);
+      color: var(--text);
+    }
+
+    /* 一定要 1 1 auto：flex:1 的起始高度是 0，iPhone Safari 會把內容區壓成一條線 */
+    .logo-dialog-body {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 10px 10px 12px;
+    }
+
+    .mk-stage {
+      position: relative;
+      width: 100%;
+      /* 顯示 logo 時保持正方形，熱區百分比才會對齊圖上的徽章 */
+      max-width: calc(100vh - 90px);
+      max-width: calc(100dvh - 90px);
+      margin-inline: auto;
+    }
+
+    .mk-stage.is-team {
+      max-width: none;
+    }
+
+    #mkImg {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      max-height: calc(100vh - 90px);
+      max-height: calc(100dvh - 90px);
+    }
+
+    .mk-stage.is-team #mkImg {
+      border-radius: 12px;
+      max-height: calc(100vh - 170px);
+      max-height: calc(100dvh - 170px);
+    }
+
+    .mk-hotspots[hidden] {
+      display: none;
+    }
+
+    .mk-hot {
+      position: absolute;
+      padding: 0;
+      border: 2px solid transparent;
+      border-radius: 12px;
+      background: transparent;
+      cursor: pointer;
+      transition: background-color 120ms ease-out, border-color 120ms ease-out;
+    }
+
+    .mk-hot:hover,
+    .mk-hot:focus-visible {
+      background: rgb(34 211 238 / 0.18);
+      border-color: rgb(34 211 238 / 0.85);
+    }
+
+    .mk-hint {
+      margin: 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8125rem;
+    }
+
+    .mk-hint.is-hidden {
+      visibility: hidden;
+    }
+
+    .mk-tabs {
+      display: grid;
+      grid-template-columns: 1.15fr 0.8fr 0.85fr 1.45fr 1fr;
+      gap: 4px;
+    }
+
+    .mk-tab {
+      min-width: 0;
+      min-height: 40px;
+      padding: 6px 4px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface-muted);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.875rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow-wrap: normal;
+      cursor: pointer;
+    }
+
+    .mk-tab[aria-selected="true"] {
+      border-color: var(--cta-border);
+      background: linear-gradient(180deg, #f6d77e, #d9a23c);
+      color: #3b2a05;
+    }
+
+    @media (max-width: 360px) {
+      .mk-tab {
+        font-size: 0.75rem;
+        padding-inline: 2px;
+      }
+    }
+
     /* ---------- Footer ---------- */
 
     .site-footer {
@@ -1183,6 +1406,24 @@ PAGE_TEMPLATE = r"""<!doctype html>
 
     .site-footer p {
       margin: 0 0 4px;
+    }
+
+    .team-link {
+      padding: 0;
+      border: none;
+      background: transparent;
+      color: #b8892a;
+      font: inherit;
+      font-weight: 800;
+      text-decoration: underline dotted;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .team-link {
+        color: #e2b04a;
+      }
     }
 
     @media (max-width: 720px) {
@@ -1210,6 +1451,20 @@ PAGE_TEMPLATE = r"""<!doctype html>
 </head>
 
 <body>
+  <div class="splash" id="splash" aria-hidden="true"><img src="mark.webp" alt="" width="480" height="480"></div>
+  <script>
+    (() => {
+      const splash = document.getElementById("splash");
+      const removeSplash = () => splash.remove();
+
+      splash.addEventListener("animationend", event => {
+        if (event.target === splash) removeSplash();
+      });
+      splash.addEventListener("click", removeSplash);
+      setTimeout(removeSplash, 1800);
+    })();
+  </script>
+
   <header class="site-header">
     <div class="top-controls">
       <div class="language-switcher">
@@ -1230,10 +1485,10 @@ __LANGUAGE_OPTIONS__
       <span id="localizedTimezoneLabel"></span>
     </p>
 
-    <p class="credit-badge">
+    <button type="button" class="credit-badge" data-open-logo aria-haspopup="dialog">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 7.5 11 12 4.5 16.5 11 21 7.5 19 18H5z"/><rect x="5" y="19.25" width="14" height="2" rx="1"/></svg>
-      <span data-i18n="baseTimeNotice">由大佬群CSL製作</span>
-    </p>
+      <span data-i18n="baseTimeNotice">由大佬群製作</span>
+    </button>
   </header>
 
   <main>
@@ -1279,8 +1534,36 @@ __BODY__
 
   <footer class="site-footer">
     <p data-i18n="footerText">本頁僅整理公開獎勵連結，實際領取狀態以遊戲內顯示為準。</p>
-    <p>© __YEAR__ 大佬群CSL. All rights reserved.</p>
+    <p>Copyright © <span id="copyrightYear">__YEAR__</span> <button type="button" class="team-link" data-open-logo aria-haspopup="dialog">大佬群</button> 製作</p>
   </footer>
+
+  <dialog id="logoDialog" aria-labelledby="logoDialogTitle" closedby="any">
+    <div class="logo-dialog-head">
+      <h2 id="logoDialogTitle">大佬群</h2>
+      <form method="dialog">
+        <button type="submit" class="logo-close" aria-label="關閉" data-i18n-aria="close">✕</button>
+      </form>
+    </div>
+    <div class="logo-dialog-body">
+      <div class="mk-stage" id="mkStage">
+        <img id="mkImg" src="mark.webp" alt="大佬群" width="480" height="480">
+        <div class="mk-hotspots" id="mkHotspots">
+          <button type="button" class="mk-hot" data-team="0" aria-label="CM大佬群" style="left:6.1%;top:12.5%;width:39.5%;height:20.5%"></button>
+          <button type="button" class="mk-hot" data-team="1" aria-label="SOF大佬群" style="left:54.9%;top:12.5%;width:40.8%;height:20.1%"></button>
+          <button type="button" class="mk-hot" data-team="2" aria-label="Gangster大佬群" style="left:1.6%;top:68%;width:47.7%;height:20.3%"></button>
+          <button type="button" class="mk-hot" data-team="3" aria-label="CM.B大佬群" style="left:53.9%;top:68%;width:43.2%;height:20.1%"></button>
+        </div>
+      </div>
+      <p class="mk-hint" id="mkHint" data-i18n="tapTeam">點選隊伍查看</p>
+      <div class="mk-tabs" role="tablist" aria-label="大佬群">
+        <button type="button" class="mk-tab" role="tab" data-team="-1" aria-selected="true" aria-controls="mkStage">大佬群</button>
+        <button type="button" class="mk-tab" role="tab" data-team="0" aria-selected="false" aria-controls="mkStage">CM</button>
+        <button type="button" class="mk-tab" role="tab" data-team="1" aria-selected="false" aria-controls="mkStage">SOF</button>
+        <button type="button" class="mk-tab" role="tab" data-team="2" aria-selected="false" aria-controls="mkStage">Gangster</button>
+        <button type="button" class="mk-tab" role="tab" data-team="3" aria-selected="false" aria-controls="mkStage">CM.B</button>
+      </div>
+    </div>
+  </dialog>
 
   <dialog id="clearDialog" aria-labelledby="clearDialogTitle" closedby="any">
     <h1 id="clearDialogTitle" data-i18n="clearConfirm">確定要清除所有已領取紀錄嗎？</h1>
@@ -1470,25 +1753,78 @@ __BODY__
         render();
       });
 
-      // closedby="any" 尚未支援的瀏覽器（Safari）補上點背景關閉。
-      if (!("closedBy" in HTMLDialogElement.prototype)) {
-        const isOutside = event => {
-          const rect = clearDialog.getBoundingClientRect();
+      enableBackdropClose(clearDialog);
+    }
 
-          return event.clientX < rect.left || event.clientX > rect.right ||
-            event.clientY < rect.top || event.clientY > rect.bottom;
-        };
+    // closedby="any" 尚未支援的瀏覽器（Safari）補上點背景關閉。
+    function enableBackdropClose(dialog) {
+      if ("closedBy" in HTMLDialogElement.prototype) return;
 
-        let pressedOutside = false;
+      const isOutside = event => {
+        const rect = dialog.getBoundingClientRect();
 
-        clearDialog.addEventListener("pointerdown", event => {
-          pressedOutside = isOutside(event);
-        });
+        return event.clientX < rect.left || event.clientX > rect.right ||
+          event.clientY < rect.top || event.clientY > rect.bottom;
+      };
 
-        clearDialog.addEventListener("pointerup", event => {
-          if (pressedOutside && isOutside(event)) clearDialog.close();
-        });
+      let pressedOutside = false;
+
+      dialog.addEventListener("pointerdown", event => {
+        pressedOutside = isOutside(event);
+      });
+
+      dialog.addEventListener("pointerup", event => {
+        if (pressedOutside && isOutside(event)) dialog.close();
+      });
+    }
+
+    const TEAMS = [
+      { src: "team-cm.webp", name: "CM大佬群", width: 803, height: 356 },
+      { src: "team-sof.webp", name: "SOF大佬群", width: 818, height: 350 },
+      { src: "team-gangster.webp", name: "Gangster大佬群", width: 805, height: 357 },
+      { src: "team-cmb.webp", name: "CM.B大佬群", width: 815, height: 364 },
+    ];
+
+    function setupLogoDialog() {
+      const logoDialog = document.querySelector("#logoDialog");
+      const stage = document.querySelector("#mkStage");
+      const img = document.querySelector("#mkImg");
+      const hotspots = document.querySelector("#mkHotspots");
+      const hint = document.querySelector("#mkHint");
+      const tabs = Array.from(logoDialog.querySelectorAll(".mk-tab"));
+
+      function showTeam(i) {
+        const team = TEAMS[i];
+
+        img.src = team ? team.src : "mark.webp";
+        img.alt = team ? team.name : "大佬群";
+        img.width = team ? team.width : 480;
+        img.height = team ? team.height : 480;
+        stage.classList.toggle("is-team", Boolean(team));
+        hotspots.hidden = Boolean(team);
+        hint.classList.toggle("is-hidden", Boolean(team));
+
+        for (const tab of tabs) {
+          tab.setAttribute("aria-selected", String(Number(tab.dataset.team) === i));
+        }
       }
+
+      logoDialog.addEventListener("click", event => {
+        const target = event.target.closest("[data-team]");
+
+        if (target) showTeam(Number(target.dataset.team));
+      });
+
+      logoDialog.addEventListener("close", () => showTeam(-1));
+
+      for (const opener of document.querySelectorAll("[data-open-logo]")) {
+        opener.addEventListener("click", () => logoDialog.showModal());
+      }
+
+      enableBackdropClose(logoDialog);
+
+      // 背景預先載入隊伍截圖，切換時不用等。
+      for (const team of TEAMS) new Image().src = team.src;
     }
 
     function isStandaloneMode() {
@@ -1568,6 +1904,8 @@ __BODY__
     bindHideClaimed();
     bindCardActions();
     bindClearClaimed();
+    setupLogoDialog();
+    document.querySelector("#copyrightYear").textContent = new Date().getFullYear();
     applyLanguage(currentLanguage);
     setupPwaInstall();
     registerServiceWorker();
@@ -1655,7 +1993,12 @@ const APP_SHELL = [
   "./icons/icon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/apple-touch-icon.png"
+  "./icons/apple-touch-icon.png",
+  "./mark.webp",
+  "./team-cm.webp",
+  "./team-sof.webp",
+  "./team-gangster.webp",
+  "./team-cmb.webp"
 ];
 
 self.addEventListener("install", event => {{
