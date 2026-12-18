@@ -1,4 +1,4 @@
-const CACHE_NAME = "coinmaster-rewards-20261218072117";
+const CACHE_NAME = "coinmaster-rewards-20261218120309";
 
 const APP_SHELL = [
   "./",
