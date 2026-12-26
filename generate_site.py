@@ -75,6 +75,7 @@ LANGUAGE_CONFIG = {
 
 I18N = {
     "zh-Hant": {
+        "home": "首頁",
         "languageLabel": "語言",
         "siteTitle": "Coin Master 每日獎勵連結",
         "lastUpdated": "最後更新",
@@ -103,6 +104,7 @@ I18N = {
         "tapTeam": "點選隊伍查看",
     },
     "en": {
+        "home": "Home",
         "languageLabel": "Language",
         "siteTitle": "Coin Master Daily Reward Links",
         "lastUpdated": "Last updated",
@@ -131,6 +133,7 @@ I18N = {
         "tapTeam": "Tap a team to view it",
     },
     "vi": {
+        "home": "Trang chủ",
         "languageLabel": "Ngôn ngữ",
         "siteTitle": "Liên kết phần thưởng Coin Master hằng ngày",
         "lastUpdated": "Cập nhật lần cuối",
@@ -159,6 +162,7 @@ I18N = {
         "tapTeam": "Chạm vào một đội để xem",
     },
     "ja": {
+        "home": "ホーム",
         "languageLabel": "言語",
         "siteTitle": "Coin Master デイリー報酬リンク",
         "lastUpdated": "最終更新",
@@ -187,6 +191,7 @@ I18N = {
         "tapTeam": "チームをタップして表示",
     },
     "ko": {
+        "home": "홈",
         "languageLabel": "언어",
         "siteTitle": "Coin Master 일일 보상 링크",
         "lastUpdated": "마지막 업데이트",
@@ -215,6 +220,7 @@ I18N = {
         "tapTeam": "팀을 눌러 확인하세요",
     },
     "th": {
+        "home": "หน้าแรก",
         "languageLabel": "ภาษา",
         "siteTitle": "ลิงก์รางวัลรายวัน Coin Master",
         "lastUpdated": "อัปเดตล่าสุด",
@@ -243,6 +249,7 @@ I18N = {
         "tapTeam": "แตะที่ทีมเพื่อดู",
     },
     "id": {
+        "home": "Beranda",
         "languageLabel": "Bahasa",
         "siteTitle": "Tautan Hadiah Harian Coin Master",
         "lastUpdated": "Terakhir diperbarui",
@@ -271,6 +278,7 @@ I18N = {
         "tapTeam": "Ketuk tim untuk melihat",
     },
     "es": {
+        "home": "Inicio",
         "languageLabel": "Idioma",
         "siteTitle": "Enlaces diarios de recompensas de Coin Master",
         "lastUpdated": "Última actualización",
@@ -299,6 +307,7 @@ I18N = {
         "tapTeam": "Toca un equipo para verlo",
     },
     "pt": {
+        "home": "Início",
         "languageLabel": "Idioma",
         "siteTitle": "Links diários de recompensas Coin Master",
         "lastUpdated": "Última atualização",
@@ -656,7 +665,7 @@ PAGE_TEMPLATE = r"""<!doctype html>
     }
 
     .site-header h1 {
-      margin: 0 0 8px;
+      margin: 0;
       font-size: clamp(1.5rem, 5vw, 2.25rem);
       line-height: 1.2;
     }
@@ -671,7 +680,7 @@ PAGE_TEMPLATE = r"""<!doctype html>
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      margin-top: 12px;
+      min-height: var(--tap);
       padding: 6px 16px 6px 12px;
       border: 2px solid #c9a24a;
       border-radius: 8px;
@@ -711,47 +720,116 @@ PAGE_TEMPLATE = r"""<!doctype html>
       filter: drop-shadow(0 1px 0 rgb(0 0 0 / 0.5));
     }
 
-    .top-controls {
-      display: flex;
+    /* 第一列：首頁｜站名｜語言 */
+    .top-bar {
+      display: grid;
+      grid-template-columns: 1fr minmax(0, auto) 1fr;
+      align-items: center;
+      gap: 12px;
+      max-width: 1068px;
+      margin: 0 auto 8px;
+    }
+
+    .home-link {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
+      justify-self: start;
+      gap: 6px;
+      min-width: var(--tap);
+      min-height: var(--tap);
+      margin-left: -10px;
+      padding: 0 10px;
+      border-radius: 999px;
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 150ms ease-out;
+    }
+
+    .home-link:hover {
+      background: rgb(255 255 255 / 0.16);
+    }
+
+    .home-link svg {
+      flex: none;
+      width: 24px;
+      height: 24px;
     }
 
     .language-switcher {
+      position: relative;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: rgb(255 255 255 / 0.16);
-      border: 1px solid rgb(255 255 255 / 0.35);
+      justify-self: end;
+      min-height: var(--tap);
+      border: 1px solid rgb(255 255 255 / 0.45);
       border-radius: 999px;
-      padding: 6px 6px 6px 14px;
-      max-width: 100%;
+      background: rgb(255 255 255 / 0.16);
+      transition: background-color 150ms ease-out;
     }
 
-    .language-switcher label {
-      font-size: 0.875rem;
-      font-weight: 700;
-      white-space: nowrap;
+    .language-switcher:hover {
+      background: rgb(255 255 255 / 0.28);
+    }
+
+    .language-switcher:focus-within {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .language-switcher svg {
+      position: absolute;
+      left: 12px;
+      width: 20px;
+      height: 20px;
+      pointer-events: none;
     }
 
     .language-switcher select {
-      color-scheme: light;
-      min-height: 36px;
-      min-width: 160px;
-      max-width: 100%;
+      appearance: none;
+      /* 按鈕寬度跟著目前語言名稱（不支援的瀏覽器會用最長的選項） */
+      field-sizing: content;
+      min-height: 42px;
       border: none;
       border-radius: 999px;
-      padding: 6px 12px;
+      padding: 6px 16px 6px 40px;
       font: inherit;
       /* iOS Safari 在表單元件字級 < 16px 時點擊會自動放大，放大後畫面就能左右滑 */
       font-size: 16px;
       font-weight: 700;
-      color: #1f2937;
-      background-color: #ffffff;
+      color: inherit;
+      background: none;
+      outline: none;
       cursor: pointer;
+    }
+
+    .language-switcher option {
+      color: #1f2937;
+      background: #ffffff;
+    }
+
+    .language-short {
+      display: none;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 12px;
     }
 
     .install-button {
@@ -1426,23 +1504,51 @@ PAGE_TEMPLATE = r"""<!doctype html>
       }
     }
 
-    @media (max-width: 720px) {
+    @media (max-width: 600px) {
+      .top-bar {
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 8px;
+      }
+
+      .site-header h1 {
+        font-size: 1.25rem;
+      }
+
+      .home-link span {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+
+      /* 只顯示語言簡稱，透明的 select 蓋在整顆按鈕上 */
       .language-switcher {
-        width: 100%;
-        justify-content: center;
-        border-radius: 18px;
+        gap: 6px;
+        padding: 0 12px;
+      }
+
+      .language-switcher svg {
+        position: static;
+      }
+
+      .language-short {
+        display: inline;
+        font-size: 0.875rem;
+        font-weight: 700;
       }
 
       .language-switcher select {
-        flex: 1;
-        min-width: 0;
-        max-width: 320px;
-      }
-
-      .install-button {
+        position: absolute;
+        inset: 0;
         width: 100%;
+        height: 100%;
+        padding: 0;
+        opacity: 0;
       }
+    }
 
+    @media (max-width: 720px) {
       .summary-controls .btn {
         width: 100%;
       }
@@ -1466,18 +1572,23 @@ PAGE_TEMPLATE = r"""<!doctype html>
   </script>
 
   <header class="site-header">
-    <div class="top-controls">
+    <div class="top-bar">
+      <a class="home-link" href="https://der46.github.io/coin-schedule/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+        <span data-i18n="home">首頁</span>
+      </a>
+
+      <h1 data-i18n="siteTitle">Coin Master 每日獎勵連結</h1>
+
       <div class="language-switcher">
-        <label for="languageSelect" data-i18n="languageLabel">語言</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
+        <span id="languageShort" class="language-short" aria-hidden="true">中文</span>
+        <label for="languageSelect" class="sr-only" data-i18n="languageLabel">語言</label>
         <select id="languageSelect">
 __LANGUAGE_OPTIONS__
         </select>
       </div>
-
-      <button id="installButton" class="install-button" type="button" hidden data-i18n="installButton">安裝到手機桌面</button>
     </div>
-
-    <h1 data-i18n="siteTitle">Coin Master 每日獎勵連結</h1>
 
     <p>
       <span data-i18n="lastUpdated">最後更新</span>：
@@ -1485,10 +1596,14 @@ __LANGUAGE_OPTIONS__
       <span id="localizedTimezoneLabel"></span>
     </p>
 
-    <button type="button" class="credit-badge" data-open-logo aria-haspopup="dialog">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 7.5 11 12 4.5 16.5 11 21 7.5 19 18H5z"/><rect x="5" y="19.25" width="14" height="2" rx="1"/></svg>
-      <span data-i18n="baseTimeNotice">由大佬群製作</span>
-    </button>
+    <div class="header-actions">
+      <button type="button" class="credit-badge" data-open-logo aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 7.5 11 12 4.5 16.5 11 21 7.5 19 18H5z"/><rect x="5" y="19.25" width="14" height="2" rx="1"/></svg>
+        <span data-i18n="baseTimeNotice">由大佬群製作</span>
+      </button>
+
+      <button id="installButton" class="install-button" type="button" hidden data-i18n="installButton">安裝到手機桌面</button>
+    </div>
   </header>
 
   <main>
@@ -1576,7 +1691,9 @@ __BODY__
   <script>
     const STORAGE_PREFIX = "coinmaster_claimed_";
     const HIDE_CLAIMED_KEY = "coinmaster_hide_claimed";
-    const LANGUAGE_KEY = "coinmaster_language";
+    // 與其他攻略站共用的語言設定（同網域），只有使用者自己選語言時才寫入。
+    const LANGUAGE_KEY = "coin999_lang";
+    const OLD_LANGUAGE_KEY = "coinmaster_language"; // 只讀，保留舊使用者的選擇
     const IOS_HINT_DISMISSED_KEY = "coinmaster_ios_hint_dismissed";
     const DEFAULT_LANGUAGE = "zh-Hant";
 
@@ -1594,10 +1711,26 @@ __BODY__
 
     let currentLanguage = detectLanguage();
 
-    function detectLanguage() {
-      const saved = localStorage.getItem(LANGUAGE_KEY);
+    function normalizeLanguage(code) {
+      if (/^zh/i.test(code || "")) return "zh-Hant";
+      if (/^pt/i.test(code || "")) return "pt";
 
-      if (saved && I18N[saved]) return saved;
+      return code && Object.hasOwn(I18N, code) ? code : null;
+    }
+
+    function readLanguage(key) {
+      try {
+        return normalizeLanguage(localStorage.getItem(key));
+      } catch {
+        return null;
+      }
+    }
+
+    function detectLanguage() {
+      const chosen = normalizeLanguage(new URLSearchParams(location.search).get("lang")) ||
+        readLanguage(LANGUAGE_KEY) || readLanguage(OLD_LANGUAGE_KEY);
+
+      if (chosen) return chosen;
 
       const preferred = navigator.languages?.length ? navigator.languages : [navigator.language];
 
@@ -1674,10 +1807,11 @@ __BODY__
     function applyLanguage(language) {
       currentLanguage = I18N[language] ? language : DEFAULT_LANGUAGE;
 
-      localStorage.setItem(LANGUAGE_KEY, currentLanguage);
       document.documentElement.lang = currentLanguage;
       document.title = t("siteTitle");
       languageSelect.value = currentLanguage;
+      document.querySelector("#languageShort").textContent =
+        currentLanguage === "zh-Hant" ? "中文" : currentLanguage.toUpperCase();
 
       for (const element of document.querySelectorAll("[data-i18n]")) {
         element.textContent = t(element.dataset.i18n);
@@ -1692,6 +1826,30 @@ __BODY__
       document.querySelector("#localizedTimezoneLabel").textContent = updateInfo.timezone_label || updateInfo.timezone;
 
       render();
+    }
+
+    function bindLanguage() {
+      languageSelect.addEventListener("change", () => {
+        try {
+          localStorage.setItem(LANGUAGE_KEY, languageSelect.value);
+        } catch {
+          // 無法存取 localStorage 時仍可切換，只是不會記住。
+        }
+
+        // 移除 ?lang=，重新整理才不會變回去。
+        const url = new URL(location.href);
+        url.searchParams.delete("lang");
+        history.replaceState(null, "", url);
+
+        applyLanguage(languageSelect.value);
+      });
+
+      // 按「上一頁」回來時，套用在其他攻略站改過的語言。
+      window.addEventListener("pageshow", event => {
+        const language = event.persisted && readLanguage(LANGUAGE_KEY);
+
+        if (language && language !== currentLanguage) applyLanguage(language);
+      });
     }
 
     function bindCardActions() {
@@ -1900,7 +2058,7 @@ __BODY__
       });
     }
 
-    languageSelect.addEventListener("change", () => applyLanguage(languageSelect.value));
+    bindLanguage();
     bindHideClaimed();
     bindCardActions();
     bindClearClaimed();

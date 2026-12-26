@@ -19,7 +19,8 @@
 - **自動更新**：GitHub Actions 每 2 小時抓取一次公開獎勵頁面，有新資料才重新產生網頁並提交。
 - **一鍵領取**：每筆獎勵都有「領取」按鈕，直接開啟遊戲連結。
 - **已領取紀錄**：可標記已領取、隱藏已領取項目，紀錄存在瀏覽器本機（localStorage）。
-- **多語系**：中文、English、Tiếng Việt、日本語、한국어、ไทย、Bahasa Indonesia、Español、Português，並依語系顯示當地時間。
+- **多語系**：中文、English、Tiếng Việt、日本語、한국어、ไทย、Bahasa Indonesia、Español、Português，並依語系顯示當地時間。語言選擇存在 `coin999_lang`，與其他攻略站共用（同網域），只有使用者自己切換時才寫入。
+- **首頁連結**：頁首最左邊的房子圖示回到[活動時刻表](https://der46.github.io/coin-schedule/)。
 - **PWA**：可「加入主畫面」當成 App 使用，支援離線瀏覽（Service Worker 快取）。
 
 ## 安裝到手機桌面
