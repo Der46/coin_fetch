@@ -515,6 +515,14 @@ PAGE_TEMPLATE = r"""<!doctype html>
   <meta name="apple-mobile-web-app-title" content="Coin Rewards">
 
   <title>Coin Master 每日獎勵連結</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="每日獎勵連結">
+  <meta property="og:description" content="每天更新的免費轉盤與金幣連結">
+  <meta property="og:url" content="https://der46.github.io/coin_fetch/">
+  <meta property="og:image" content="https://der46.github.io/coin_fetch/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
@@ -1648,6 +1656,7 @@ __BODY__
   </main>
 
   <footer class="site-footer">
+    <script src="/coin-schedule/tools.js" data-tool="reward" defer></script>
     <p data-i18n="footerText">本頁僅整理公開獎勵連結，實際領取狀態以遊戲內顯示為準。</p>
     <p>Copyright © <span id="copyrightYear">__YEAR__</span> <button type="button" class="team-link" data-open-logo aria-haspopup="dialog">大佬群</button> 製作</p>
   </footer>
